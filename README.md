@@ -6,12 +6,6 @@
 
 #### Check out my other projects on my personal website 👨‍💻 --> [jimfleax.in](https://jimfleax.in)
 
-### Check out my latest project 🔥 - [MetaSkills](https://metaskills.site/)
-
-- MetaSkills is an interactive learning platform
-- Sharpen your metaskills with MetaSkills!
-- Tech stack used: React, Node.js, Express.js, and MongoDB.
-
 ### Connect with me:
 
 - Twitter --> [https://twitter.com/jimfleax](https://twitter.com/jimfleax)
